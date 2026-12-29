@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microsoft - Cloud, Computers, Apps &amp; Gaming</title>
+    <link href="./dist/style.css" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/png">
+</head>
+
+<body>
+    <div class="container mx-auto">
+        <div class="navbar flex justify-between items-center p-4">
+            <div class="flex justify-center items-center md:order-2">
+                <div class="hamburger inline-block cursor-pointer p-4 md:hidden">
+                    <div class="line h-0.5 w-6 my-1 bg-black"></div>
+                    <div class="line h-0.5 w-6 my-1 bg-black"></div>
+                    <div class="line h-0.5 w-6 my-1 bg-black"></div>
+                </div>
+                <div class="search md:hidden w-5 mr-2"><img src="search.svg" alt="search"></div>
+            </div>
+
+            <div class="logo text-center flex md:order-1">
+                <div class="p-4 w-40 flex justify-center"><img class="w-[60%]" src="Microsoft-Logo.png" alt="ms"></div>
+                <div
+                    class="features w-fit md:w-auto md:ml-1 bg-gray-200 md:bg-white absolute md:static inset-0 md:flex md:items-center md:mx-4 md:space-x-6 -translate-x-96 md:translate-x-0">
+                    <div class="fitem text-sm hover:underline cursor-pointer">Microsoft 365</div>
+                    <div class="fitem text-sm hover:underline cursor-pointer">Office</div>
+                    <div class="fitem text-sm hover:underline cursor-pointer">Windows</div>
+                    <div class="fitem text-sm hover:underline cursor-pointer">Surface</div>
+                    <div class="fitem text-sm hover:underline cursor-pointer">Xbox</div>
+                    <div class="fitem text-sm hover:underline cursor-pointer">Support</div>
+                </div>
+            </div>
+            <div class="cart text-center md:order-3 flex">
+                <div class="text-sm search hidden md:block mr-6 hover:underline cursor-pointer">All Microsoft</div>
+                <img src="search.svg" class="w-5 mr-2" alt="search">
+                <div class="flex">
+                    <img src="cart-svgrepo-com.svg" class="w-5 mr-2" alt="cart">
+                    <img src="account-svgrepo-com.svg" class="w-5 mr-2" alt="acc">
+                </div>
+            </div>
+        </div>
+
+
+        <div class="slider flex flex-col-reverse md:flex-row bg-[#f2f2f2] mx-2">
+            <div class="left flex flex-col justify-center items-center md:items-baseline py-12 lg:ml-32">
+                <h1 class="text-2xl font-medium md:text-4xl mx-5">Surface Laptop 4</h1>
+                <p class="w-3/4 mx-5 text-center md:text-left">Do it all with a perfect balance of sleek, ultra-thin
+                    design, multitasking speed and improved performance</p>
+                <button class="text-yellow-50 hover:text-white bg-gray-800 hover:bg-black px-4 py-2 font-bold my-6 mx-5 cursor-auto rounded-2xl ">Shop Now ></button>
+            </div>
+            <div class="right">
+                <img class="md:w-auto" src="Microsoft-Surface-Laptop-4.jpg" alt="Laptops">
+            </div>
+        </div>
+
+        <div class="promo space-y-4 flex flex-col md:flex-row lg:justify-center mt-6">
+            <div class="item flex items-center mx-3 space-x-2">
+                <img class="w-9" src="windows2.webp" alt="window">
+                <span class="text-sm font-semibold hover:underline cursor-pointer">Choose your Microsoft 365</span>
+            </div>
+            <div class="item ml-4 flex items-center mx-3 space-x-2">
+                <img class="w-8" src="exploreSur.svg" alt="Surface">
+                <span class="text-sm font-semibold hover:underline cursor-pointer">Explore Surface devices</span>
+            </div>
+            <div class="item flex ml-4 items-center mx-3 space-x-2">
+                <img class="w-7" src="xbox.jpg" alt="xbox">
+                <span class="text-sm font-semibold hover:underline cursor-pointer">Buy Xbox games</span>
+            </div>
+            <div class="item ml-4 mb-3 flex items-center mx-3 space-x-2">
+                <img class="w-8" src="11.png" alt="window">
+                <span class="text-sm font-semibold hover:underline cursor-pointer">Get Windows 11</span>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
